@@ -1,0 +1,14 @@
+benchmark_rows=40
+benchmark_cols=40
+node_count=1600
+non_zeros=7840
+selected_solver=cg
+selected_preconditioner=jacobi
+iterations=183
+estimated_error=0.00000000
+solve_time_ms=105.53400000
+min_voltage_v=0.94900399
+max_ir_drop_v=0.05099601
+violation_threshold_v=0.03000000
+violation_count=811
+supply_voltage_v=1.00000000

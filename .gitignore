@@ -1,0 +1,8 @@
+.tmp/
+build/
+__pycache__/
+*.pyc
+
+outputs/*
+!outputs/sample_compare/
+!outputs/sample_compare/**

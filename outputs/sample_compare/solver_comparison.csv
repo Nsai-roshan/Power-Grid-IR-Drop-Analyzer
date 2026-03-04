@@ -1,0 +1,5 @@
+solver,preconditioner,iterations,estimated_error,time_ms,success
+cg,jacobi,183,0.00000000,92.99800000,1
+cg,none,210,0.00000000,103.58900000,1
+gmres,jacobi,325,0.00000000,22137.45300000,1
+gmres,ilut,12,0.00000000,534.01900000,1
